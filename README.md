@@ -8,3 +8,5 @@ This repository contains my solution to the **Recipes** project from The Odin Pr
 
 Every project I complete helps me improve my skills and brings me one step closer to becoming a better software developer.
 
+This is the link to the exercise: [Odin Recipes](https://medgabrielgarcia-star.github.io/odin-recipes/)
+
