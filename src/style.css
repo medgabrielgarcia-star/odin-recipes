@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    margin: 100px;
+    background-color: #3f5;
+}
+
+.card{
+    box-shadow: 0 0 10px #000b;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.card ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.card li{
+    list-style: none;
+}
+
+.card a{
+    text-decoration: none;
+}
